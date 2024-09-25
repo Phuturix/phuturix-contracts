@@ -1,2 +1,4 @@
 /target
 /coverage
+config.bat
+node_modules
